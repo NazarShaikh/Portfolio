@@ -18,6 +18,9 @@ tags:[
 github:
 "https://github.com/NazarShaikh/AI_student_Performance_advisor",
 
+demo:
+"https://aistudentperformanceadvisor-5cjwht4appmfloaj3t8xmpg.streamlit.app/",
+
 featured:true
 
 },

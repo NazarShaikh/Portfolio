@@ -19,7 +19,7 @@ description:"Certified in Full Stack Web Development"
 
 
 {
-icon:<BookOpen size={35}/>,
+icon:<Award size={35}/>,
 number:"01",
 title:"C Programming",
 description:"Certified in C Language Fundamentals"
@@ -27,7 +27,7 @@ description:"Certified in C Language Fundamentals"
 
 
 {
-icon:<BookOpen size={35}/>,
+icon:<Award size={35}/>,
 number:"01",
 title:"Basics of AI",
 description:"Certified in Artificial Intelligence Fundamentals"
@@ -156,7 +156,7 @@ text-4xl
 font-bold
 ">
 
-{item.number}
+{/* {item.number} */}
 
 </h3>
 

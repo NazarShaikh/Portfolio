@@ -111,8 +111,7 @@ text-gray-200
 
 sequence={[
 
-"AI/ML Developer",
-2000,
+
 
 "Machine Learning Enthusiast",
 2000,
@@ -376,7 +375,7 @@ font-bold
 text-cyan-400
 ">
 
-AI/ML Developer
+AI/ML Aspirant
 
 </h3>
 
